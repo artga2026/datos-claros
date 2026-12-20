@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datos-claros"
+version = "0.1.0"
+description = "Perfil de un CSV en una página: tipos, nulos, duplicados, rangos y outliers. Skill + CLI, sin nube ni claves."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Gaston" }]
+keywords = ["csv", "data-profiling", "data-quality", "cli", "skill"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+datos-claros = "datosclaros.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
